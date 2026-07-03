@@ -1,0 +1,214 @@
+{
+  "terms": [
+    {
+      "id": "term_001",
+      "term": "Variável",
+      "definition": "Uma letra ou símbolo que representa um número desconhecido ou que pode mudar.",
+      "example": "Em 2x + 3 = 7, x é uma variável.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_002",
+      "term": "Constante",
+      "definition": "Um número que não muda e tem um valor fixo.",
+      "example": "Em 2x + 3 = 7, os números 2, 3 e 7 são constantes.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_003",
+      "term": "Equação",
+      "definition": "Uma afirmação matemática que mostra que duas expressões são iguais.",
+      "example": "2x + 3 = 7 é uma equação.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_004",
+      "term": "Expressão",
+      "definition": "Uma combinação de números, variáveis e operações, mas sem o sinal de igualdade.",
+      "example": "2x + 3 é uma expressão.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_005",
+      "term": "Fração",
+      "definition": "Uma parte de um todo, representada por dois números separados por uma linha.",
+      "example": "3/4 significa 3 partes de um total de 4 partes.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_006",
+      "term": "Numerador",
+      "definition": "O número de cima em uma fração, que indica quantas partes você tem.",
+      "example": "Em 3/4, o numerador é 3.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_007",
+      "term": "Denominador",
+      "definition": "O número de baixo em uma fração, que indica em quantas partes o todo foi dividido.",
+      "example": "Em 3/4, o denominador é 4.",
+      "difficulty": 1
+    },
+    {
+      "id": "term_008",
+      "term": "Potência",
+      "definition": "Uma forma abreviada de multiplicar um número por si mesmo várias vezes.",
+      "example": "2³ = 2 × 2 × 2 = 8",
+      "difficulty": 2
+    },
+    {
+      "id": "term_009",
+      "term": "Base",
+      "definition": "O número que é multiplicado por si mesmo em uma potência.",
+      "example": "Em 2³, a base é 2.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_010",
+      "term": "Expoente",
+      "definition": "O número pequeno que indica quantas vezes a base é multiplicada por si mesma.",
+      "example": "Em 2³, o expoente é 3.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_011",
+      "term": "Raiz Quadrada",
+      "definition": "O número que multiplicado por si mesmo dá o número original.",
+      "example": "√9 = 3 porque 3 × 3 = 9",
+      "difficulty": 2
+    },
+    {
+      "id": "term_012",
+      "term": "Ângulo",
+      "definition": "A abertura entre duas linhas que se encontram em um ponto.",
+      "example": "Um ângulo reto tem 90 graus.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_013",
+      "term": "Triângulo Retângulo",
+      "definition": "Um triângulo que tem um ângulo de 90 graus.",
+      "example": "Um triângulo com ângulos de 90°, 45° e 45°.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_014",
+      "term": "Hipotenusa",
+      "definition": "O lado mais longo de um triângulo retângulo, oposto ao ângulo reto.",
+      "example": "Em um triângulo retângulo com lados 3, 4 e 5, a hipotenusa é 5.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_015",
+      "term": "Cateto",
+      "definition": "Um dos dois lados menores de um triângulo retângulo, que formam o ângulo reto.",
+      "example": "Em um triângulo retângulo com lados 3, 4 e 5, os catetos são 3 e 4.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_016",
+      "term": "Seno",
+      "definition": "Uma razão trigonométrica igual ao cateto oposto dividido pela hipotenusa.",
+      "example": "sen(θ) = cateto oposto / hipotenusa",
+      "difficulty": 3
+    },
+    {
+      "id": "term_017",
+      "term": "Cosseno",
+      "definition": "Uma razão trigonométrica igual ao cateto adjacente dividido pela hipotenusa.",
+      "example": "cos(θ) = cateto adjacente / hipotenusa",
+      "difficulty": 3
+    },
+    {
+      "id": "term_018",
+      "term": "Tangente",
+      "definition": "Uma razão trigonométrica igual ao cateto oposto dividido pelo cateto adjacente.",
+      "example": "tan(θ) = cateto oposto / cateto adjacente",
+      "difficulty": 3
+    },
+    {
+      "id": "term_019",
+      "term": "Derivada",
+      "definition": "A taxa de variação de uma função em um ponto específico.",
+      "example": "A derivada de f(x) = x² é f'(x) = 2x",
+      "difficulty": 3
+    },
+    {
+      "id": "term_020",
+      "term": "Integral",
+      "definition": "A operação inversa da derivada; calcula a área sob uma curva.",
+      "example": "A integral de f(x) = 2x é F(x) = x² + C",
+      "difficulty": 3
+    },
+    {
+      "id": "term_021",
+      "term": "Limite",
+      "definition": "O valor que uma função se aproxima quando a variável se aproxima de um certo valor.",
+      "example": "lim(x→2) (x + 1) = 3",
+      "difficulty": 3
+    },
+    {
+      "id": "term_022",
+      "term": "Vetor",
+      "definition": "Uma quantidade que tem magnitude (tamanho) e direção.",
+      "example": "Uma força de 10 N para a direita é um vetor.",
+      "difficulty": 3
+    },
+    {
+      "id": "term_023",
+      "term": "Matriz",
+      "definition": "Um arranjo retangular de números organizados em linhas e colunas.",
+      "example": "Uma matriz 2×3 tem 2 linhas e 3 colunas.",
+      "difficulty": 3
+    },
+    {
+      "id": "term_024",
+      "term": "Tensão",
+      "definition": "A força aplicada por unidade de área em um material.",
+      "example": "σ = F / A (força dividida pela área)",
+      "difficulty": 3
+    },
+    {
+      "id": "term_025",
+      "term": "Deformação",
+      "definition": "A mudança relativa no tamanho ou forma de um material sob tensão.",
+      "example": "ε = ΔL / L₀ (mudança no comprimento dividida pelo comprimento original)",
+      "difficulty": 3
+    },
+    {
+      "id": "term_026",
+      "term": "Força",
+      "definition": "Uma ação que pode mudar o movimento ou a forma de um objeto.",
+      "example": "Empurrar uma caixa é aplicar uma força.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_027",
+      "term": "Momento (Torque)",
+      "definition": "A tendência de uma força de fazer um objeto girar em torno de um ponto.",
+      "example": "M = F × d (força multiplicada pela distância perpendicular)",
+      "difficulty": 3
+    },
+    {
+      "id": "term_028",
+      "term": "Aceleração",
+      "definition": "A taxa de mudança da velocidade em relação ao tempo.",
+      "example": "Se um carro vai de 0 a 100 km/h em 10 segundos, sua aceleração é 10 km/h/s.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_029",
+      "term": "Velocidade",
+      "definition": "A taxa de mudança da posição em relação ao tempo.",
+      "example": "Andar a 5 km/h significa cobrir 5 quilômetros em uma hora.",
+      "difficulty": 2
+    },
+    {
+      "id": "term_030",
+      "term": "Energia",
+      "definition": "A capacidade de fazer trabalho ou causar mudança.",
+      "example": "Energia cinética é a energia do movimento: Ec = (1/2) × m × v²",
+      "difficulty": 3
+    }
+  ]
+}

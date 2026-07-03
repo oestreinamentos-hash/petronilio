@@ -1,0 +1,119 @@
+{
+  "exercises": [
+    {
+      "id": "ex_001",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_001",
+      "question": "Quanto é 7 + 5?",
+      "type": "multiple-choice",
+      "options": ["10", "12", "15", "8"],
+      "correctAnswer": "12",
+      "explanation": "Quando somamos 7 + 5, juntamos 7 unidades com 5 unidades, resultando em 12 unidades.",
+      "difficulty": 1
+    },
+    {
+      "id": "ex_002",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_001",
+      "question": "Quanto é 20 - 8?",
+      "type": "multiple-choice",
+      "options": ["10", "12", "14", "16"],
+      "correctAnswer": "12",
+      "explanation": "Quando subtraímos 8 de 20, removemos 8 unidades, deixando 12 unidades.",
+      "difficulty": 1
+    },
+    {
+      "id": "ex_003",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_001",
+      "question": "Quanto é 6 × 4?",
+      "type": "multiple-choice",
+      "options": ["20", "24", "28", "30"],
+      "correctAnswer": "24",
+      "explanation": "Multiplicação é uma forma rápida de somar: 6 × 4 = 6 + 6 + 6 + 6 = 24",
+      "difficulty": 1
+    },
+    {
+      "id": "ex_004",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_001",
+      "question": "Quanto é 30 ÷ 5?",
+      "type": "multiple-choice",
+      "options": ["5", "6", "8", "10"],
+      "correctAnswer": "6",
+      "explanation": "Divisão é o inverso da multiplicação. 30 ÷ 5 = 6 porque 5 × 6 = 30",
+      "difficulty": 1
+    },
+    {
+      "id": "ex_005",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_002",
+      "question": "Quanto é 1/4 + 2/4?",
+      "type": "multiple-choice",
+      "options": ["1/2", "3/4", "1/8", "3/8"],
+      "correctAnswer": "3/4",
+      "explanation": "Quando os denominadores são iguais, somamos apenas os numeradores: 1/4 + 2/4 = 3/4",
+      "difficulty": 2
+    },
+    {
+      "id": "ex_006",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_003",
+      "question": "Quanto é 2³?",
+      "type": "multiple-choice",
+      "options": ["6", "8", "9", "12"],
+      "correctAnswer": "8",
+      "explanation": "2³ significa 2 × 2 × 2 = 8. Multiplicamos a base (2) por ela mesma 3 vezes (o expoente).",
+      "difficulty": 2
+    },
+    {
+      "id": "ex_007",
+      "moduleId": "fundamentals",
+      "lessonId": "fund_003",
+      "question": "Qual é a raiz quadrada de 16?",
+      "type": "multiple-choice",
+      "options": ["2", "4", "6", "8"],
+      "correctAnswer": "4",
+      "explanation": "√16 = 4 porque 4 × 4 = 16. A raiz quadrada é o número que multiplicado por si mesmo dá o valor.",
+      "difficulty": 2
+    },
+    {
+      "id": "ex_008",
+      "moduleId": "algebra",
+      "lessonId": "alg_002",
+      "question": "Resolva: x + 5 = 12. Qual é o valor de x?",
+      "type": "multiple-choice",
+      "options": ["5", "7", "12", "17"],
+      "correctAnswer": "7",
+      "explanation": "Para resolver x + 5 = 12, subtraímos 5 de ambos os lados: x = 12 - 5 = 7",
+      "difficulty": 2
+    },
+    {
+      "id": "ex_009",
+      "moduleId": "algebra",
+      "lessonId": "alg_002",
+      "question": "Resolva: 2x = 10. Qual é o valor de x?",
+      "type": "multiple-choice",
+      "options": ["3", "5", "8", "12"],
+      "correctAnswer": "5",
+      "explanation": "Para resolver 2x = 10, dividimos ambos os lados por 2: x = 10 ÷ 2 = 5",
+      "difficulty": 2
+    },
+    {
+      "id": "ex_010",
+      "moduleId": "trigonometry",
+      "lessonId": "trig_001",
+      "question": "Em um triângulo retângulo, qual é a razão trigonométrica seno?",
+      "type": "multiple-choice",
+      "options": [
+        "cateto adjacente / hipotenusa",
+        "cateto oposto / hipotenusa",
+        "cateto oposto / cateto adjacente",
+        "hipotenusa / cateto oposto"
+      ],
+      "correctAnswer": "cateto oposto / hipotenusa",
+      "explanation": "Seno é definido como a razão entre o cateto oposto e a hipotenusa: sen(θ) = oposto / hipotenusa",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "modules": [
+    {
+      "id": "fundamentals",
+      "title": "Fundamentos Essenciais",
+      "description": "Construa uma base sólida em matemática básica",
+      "color": "bg-blue-500",
+      "lessons": [
+        {
+          "id": "fund_001",
+          "title": "Números e Operações Básicas",
+          "duration": 15,
+          "difficulty": 1,
+          "content": "# Números e Operações Básicas\n\nOs números são a base de toda a matemática. Vamos começar entendendo os diferentes tipos de números.\n\n## Tipos de Números\n\n### Números Naturais\nSão os números que usamos para contar: 1, 2, 3, 4, 5...\n\n### Números Inteiros\nIncluem os números naturais, zero e números negativos: ..., -2, -1, 0, 1, 2...\n\n### Números Decimais\nNúmeros com vírgula: 3,14 ou 2,5\n\n## Operações Básicas\n\n### Adição (+)\nJuntar quantidades. Exemplo: 3 + 2 = 5\n\n### Subtração (-)\nTirar uma quantidade de outra. Exemplo: 5 - 2 = 3\n\n### Multiplicação (×)\nRepetir uma quantidade várias vezes. Exemplo: 3 × 4 = 12\n\n### Divisão (÷)\nDividir uma quantidade em partes iguais. Exemplo: 12 ÷ 3 = 4",
+          "examples": [
+            {
+              "title": "Exemplo 1: Adição Simples",
+              "description": "Se você tem 5 maçãs e ganha mais 3, quantas maçãs tem?",
+              "calculation": "5 + 3 = 8",
+              "explanation": "Quando somamos, estamos juntando quantidades."
+            },
+            {
+              "title": "Exemplo 2: Subtração",
+              "description": "Se você tem 10 reais e gasta 3, quanto sobra?",
+              "calculation": "10 - 3 = 7",
+              "explanation": "Quando subtraímos, estamos tirando uma quantidade."
+            },
+            {
+              "title": "Exemplo 3: Multiplicação",
+              "description": "Se você tem 4 caixas com 6 lápis em cada uma, quantos lápis tem?",
+              "calculation": "4 × 6 = 24",
+              "explanation": "Multiplicação é uma forma rápida de somar a mesma quantidade várias vezes."
+            }
+          ]
+        },
+        {
+          "id": "fund_002",
+          "title": "Frações e Proporções",
+          "duration": 20,
+          "difficulty": 2,
+          "content": "# Frações e Proporções\n\nFrações representam partes de um todo.\n\n## O que é uma Fração?\n\nUma fração é escrita como: **numerador/denominador**\n\n- **Numerador** (número de cima): quantas partes você tem\n- **Denominador** (número de baixo): em quantas partes o todo foi dividido\n\nExemplo: 3/4 significa que você tem 3 partes de um total de 4 partes.\n\n## Operações com Frações\n\n### Soma de Frações\nCom o mesmo denominador: 1/4 + 2/4 = 3/4\n\n### Subtração de Frações\nCom o mesmo denominador: 3/4 - 1/4 = 2/4 = 1/2\n\n## Proporções\n\nUma proporção é uma igualdade entre duas razões.\n\nExemplo: Se 2 kg de arroz custa R$ 10, quanto custa 5 kg?\n2/10 = 5/x\nx = 25"
+        },
+        {
+          "id": "fund_003",
+          "title": "Potências e Raízes",
+          "duration": 18,
+          "difficulty": 2,
+          "content": "# Potências e Raízes\n\n## Potências\n\nPotência é uma forma abreviada de multiplicar um número por ele mesmo várias vezes.\n\n**Notação: a^n** (a elevado a n)\n\n- **Base (a)**: o número que será multiplicado\n- **Expoente (n)**: quantas vezes multiplicar\n\nExemplo: 2^3 = 2 × 2 × 2 = 8\n\n## Raízes\n\nRaiz é o inverso da potência.\n\n**Raiz quadrada (√)**: qual número multiplicado por ele mesmo dá o valor?\n\nExemplo: √9 = 3 (porque 3 × 3 = 9)\n\n## Notação Científica\n\nUsada para escrever números muito grandes ou muito pequenos.\n\nExemplo: 5.000.000 = 5 × 10^6"
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "title": "Álgebra Fundamental",
+      "description": "Desenvolva habilidades algébricas essenciais",
+      "color": "bg-purple-500",
+      "lessons": [
+        {
+          "id": "alg_001",
+          "title": "Expressões Algébricas",
+          "duration": 20,
+          "difficulty": 2,
+          "content": "# Expressões Algébricas\n\n## O que é uma Expressão Algébrica?\n\nÉ uma combinação de números, letras (variáveis) e operações matemáticas.\n\nExemplo: 2x + 3y - 5\n\n## Variáveis e Constantes\n\n- **Variáveis**: letras que representam números desconhecidos (x, y, z)\n- **Constantes**: números fixos (2, 3, 5)\n\n## Simplificação\n\nCombinar termos semelhantes:\n2x + 3x = 5x\n\n## Produtos Notáveis\n\n(a + b)² = a² + 2ab + b²\n(a - b)² = a² - 2ab + b²\n(a + b)(a - b) = a² - b²"
+        },
+        {
+          "id": "alg_002",
+          "title": "Equações Lineares",
+          "duration": 22,
+          "difficulty": 2,
+          "content": "# Equações Lineares\n\n## O que é uma Equação?\n\nUma equação é uma igualdade que contém uma ou mais variáveis.\n\nExemplo: 2x + 3 = 7\n\n## Resolvendo Equações\n\nO objetivo é encontrar o valor da variável.\n\n**Passo 1**: Isole a variável\n**Passo 2**: Faça as operações inversas\n\nExemplo:\n2x + 3 = 7\n2x = 7 - 3\n2x = 4\nx = 4 ÷ 2\nx = 2"
+        },
+        {
+          "id": "alg_003",
+          "title": "Equações Quadráticas",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Equações Quadráticas\n\n## Forma Padrão\n\nax² + bx + c = 0\n\n## Fórmula de Bhaskara\n\nx = (-b ± √(b² - 4ac)) / 2a\n\n## Exemplo\n\nx² - 5x + 6 = 0\n\na = 1, b = -5, c = 6\n\nx = (5 ± √(25 - 24)) / 2\nx = (5 ± 1) / 2\n\nx₁ = 3 ou x₂ = 2"
+        }
+      ]
+    },
+    {
+      "id": "trigonometry",
+      "title": "Trigonometria",
+      "description": "Domine trigonometria para cálculos de engenharia",
+      "color": "bg-green-500",
+      "lessons": [
+        {
+          "id": "trig_001",
+          "title": "Conceitos Básicos",
+          "duration": 20,
+          "difficulty": 2,
+          "content": "# Trigonometria - Conceitos Básicos\n\n## Ângulos\n\n### Medidas de Ângulos\n- **Graus (°)**: 360° é uma volta completa\n- **Radianos (rad)**: 2π rad é uma volta completa\n\n## Triângulo Retângulo\n\nUm triângulo com um ângulo de 90°.\n\n- **Hipotenusa**: lado oposto ao ângulo reto\n- **Cateto oposto**: lado oposto ao ângulo que estamos estudando\n- **Cateto adjacente**: lado ao lado do ângulo que estamos estudando\n\n## Razões Trigonométricas\n\n**Seno (sen)** = cateto oposto / hipotenusa\n**Cosseno (cos)** = cateto adjacente / hipotenusa\n**Tangente (tan)** = cateto oposto / cateto adjacente"
+        },
+        {
+          "id": "trig_002",
+          "title": "Funções Trigonométricas",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Funções Trigonométricas\n\n## Gráficos das Funções\n\n### Função Seno\n- Oscila entre -1 e 1\n- Período: 2π\n\n### Função Cosseno\n- Oscila entre -1 e 1\n- Período: 2π\n- Deslocada 90° em relação ao seno\n\n### Função Tangente\n- Varia de -∞ a +∞\n- Período: π\n\n## Identidades Trigonométricas\n\nsen²θ + cos²θ = 1\ntan θ = sen θ / cos θ"
+        },
+        {
+          "id": "trig_003",
+          "title": "Aplicações em Engenharia",
+          "duration": 20,
+          "difficulty": 3,
+          "content": "# Aplicações em Engenharia\n\n## Decomposição de Vetores\n\nUm vetor pode ser decomposto em componentes horizontal e vertical:\n\nVx = V × cos(θ)\nVy = V × sen(θ)\n\n## Cálculo de Forças\n\nEm estruturas, frequentemente precisamos decompor forças em componentes.\n\n## Lei dos Senos\n\na/sen(A) = b/sen(B) = c/sen(C)\n\n## Lei dos Cossenos\n\nc² = a² + b² - 2ab × cos(C)"
+        }
+      ]
+    },
+    {
+      "id": "calculus",
+      "title": "Cálculo",
+      "description": "Entenda conceitos de mudança e acumulação",
+      "color": "bg-red-500",
+      "lessons": [
+        {
+          "id": "calc_001",
+          "title": "Limites e Continuidade",
+          "duration": 20,
+          "difficulty": 3,
+          "content": "# Limites e Continuidade\n\n## Conceito de Limite\n\nO limite descreve o valor que uma função se aproxima quando a variável se aproxima de um certo valor.\n\n**Notação**: lim(x→a) f(x) = L\n\n## Continuidade\n\nUma função é contínua em um ponto se:\n1. A função está definida no ponto\n2. O limite existe\n3. O limite é igual ao valor da função"
+        },
+        {
+          "id": "calc_002",
+          "title": "Derivadas",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Derivadas\n\n## O que é uma Derivada?\n\nA derivada mede a taxa de variação de uma função.\n\n**Notação**: f'(x) ou df/dx\n\n## Interpretação Geométrica\n\nA derivada é a inclinação da reta tangente à curva.\n\n## Regras de Derivação\n\n**Regra da Potência**: d/dx(x^n) = n × x^(n-1)\n**Regra do Produto**: (uv)' = u'v + uv'\n**Regra da Cadeia**: (f(g(x)))' = f'(g(x)) × g'(x)\n\n## Aplicações\n\n- **Velocidade**: derivada da posição\n- **Aceleração**: derivada da velocidade"
+        },
+        {
+          "id": "calc_003",
+          "title": "Integrais",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Integrais\n\n## O que é uma Integral?\n\nA integral é o inverso da derivada. Ela acumula mudanças.\n\n**Notação**: ∫ f(x) dx\n\n## Integral Definida\n\n∫[a,b] f(x) dx = F(b) - F(a)\n\nRepresenta a área sob a curva entre a e b.\n\n## Regras de Integração\n\n∫ x^n dx = (x^(n+1))/(n+1) + C\n∫ e^x dx = e^x + C\n∫ 1/x dx = ln(x) + C\n\n## Aplicações\n\n- **Área**: sob uma curva\n- **Volume**: de sólidos de revolução\n- **Trabalho**: em física"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "Engenharia Mecânica",
+      "description": "Aplicações práticas em engenharia mecânica",
+      "color": "bg-orange-500",
+      "lessons": [
+        {
+          "id": "eng_001",
+          "title": "Estática",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Estática\n\n## Equilíbrio de Forças\n\nUm objeto está em equilíbrio quando a soma de todas as forças é zero.\n\n**Condição de Equilíbrio**:\nΣF = 0\nΣM = 0 (soma dos momentos também deve ser zero)\n\n## Momentos (Torques)\n\nMomento = Força × Distância Perpendicular\nM = F × d\n\n## Centróides\n\nO centróide é o ponto de equilíbrio de uma figura.\n\nPara um retângulo: centróide está no centro."
+        },
+        {
+          "id": "eng_002",
+          "title": "Dinâmica",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Dinâmica\n\n## Cinemática\n\nEstudo do movimento sem considerar as causas.\n\n**Velocidade**: v = Δs / Δt\n**Aceleração**: a = Δv / Δt\n\n## Leis de Newton\n\n**1ª Lei**: Um objeto em repouso permanece em repouso, e um em movimento permanece em movimento, a menos que uma força atue sobre ele.\n\n**2ª Lei**: F = m × a\n\n**3ª Lei**: Para cada ação, há uma reação igual e oposta.\n\n## Trabalho e Energia\n\n**Trabalho**: W = F × d × cos(θ)\n**Energia Cinética**: Ec = (1/2) × m × v²\n**Energia Potencial**: Ep = m × g × h"
+        },
+        {
+          "id": "eng_003",
+          "title": "Resistência dos Materiais",
+          "duration": 25,
+          "difficulty": 3,
+          "content": "# Resistência dos Materiais\n\n## Tensão e Deformação\n\n**Tensão (σ)**: σ = F / A (força por unidade de área)\n\n**Deformação (ε)**: ε = ΔL / L₀ (mudança relativa no comprimento)\n\n## Lei de Hooke\n\nσ = E × ε\n\nOnde E é o módulo de elasticidade (módulo de Young).\n\n## Tipos de Tensão\n\n- **Tração**: puxando o material\n- **Compressão**: empurrando o material\n- **Cisalhamento**: forças em direções opostas\n- **Torção**: rotação"
+        },
+        {
+          "id": "eng_004",
+          "title": "Termodinâmica Básica",
+          "duration": 20,
+          "difficulty": 3,
+          "content": "# Termodinâmica Básica\n\n## Conceitos Fundamentais\n\n**Temperatura**: medida do movimento das moléculas\n**Calor**: energia transferida entre objetos\n**Energia Interna**: energia total das moléculas\n\n## Leis da Termodinâmica\n\n**1ª Lei**: ΔU = Q - W\nA mudança na energia interna é igual ao calor adicionado menos o trabalho realizado.\n\n**2ª Lei**: A entropia do universo sempre aumenta.\n\n## Transferência de Calor\n\n**Condução**: através de um material\nQ = k × A × ΔT / d\n\n**Convecção**: através de fluidos\n**Radiação**: através de ondas eletromagnéticas"
+        }
+      ]
+    }
+  ]
+}

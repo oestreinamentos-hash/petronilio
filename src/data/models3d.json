@@ -1,0 +1,274 @@
+{
+  "models": [
+    {
+      "id": "beam_simple",
+      "name": "Viga Simples",
+      "category": "Estrutural",
+      "description": "Viga retangular simples para análise de tensão",
+      "dimensions": {
+        "length": 1000,
+        "width": 50,
+        "height": 100
+      },
+      "geometry": "box",
+      "defaultMaterial": "steel",
+      "thumbnail": "📦"
+    },
+    {
+      "id": "cylinder_shaft",
+      "name": "Eixo Cilíndrico",
+      "category": "Transmissão",
+      "description": "Eixo cilíndrico para transmissão de potência",
+      "dimensions": {
+        "radius": 25,
+        "length": 500
+      },
+      "geometry": "cylinder",
+      "defaultMaterial": "steel",
+      "thumbnail": "⚙️"
+    },
+    {
+      "id": "plate_flat",
+      "name": "Placa Plana",
+      "category": "Estrutural",
+      "description": "Placa plana para análise de deformação",
+      "dimensions": {
+        "length": 500,
+        "width": 500,
+        "thickness": 10
+      },
+      "geometry": "box",
+      "defaultMaterial": "aluminum",
+      "thumbnail": "📋"
+    },
+    {
+      "id": "hollow_cylinder",
+      "name": "Tubo Cilíndrico",
+      "category": "Transmissão",
+      "description": "Tubo cilíndrico oco para análise de torção",
+      "dimensions": {
+        "outerRadius": 50,
+        "innerRadius": 40,
+        "length": 800
+      },
+      "geometry": "lathe",
+      "defaultMaterial": "steel",
+      "thumbnail": "🔩"
+    },
+    {
+      "id": "beam_i",
+      "name": "Viga I",
+      "category": "Estrutural",
+      "description": "Viga em perfil I para análise de flexão",
+      "dimensions": {
+        "length": 1200,
+        "flangeWidth": 100,
+        "webHeight": 200,
+        "thickness": 10
+      },
+      "geometry": "composite",
+      "defaultMaterial": "steel",
+      "thumbnail": "I"
+    },
+    {
+      "id": "bracket",
+      "name": "Suporte em L",
+      "category": "Estrutural",
+      "description": "Suporte em L para fixação e análise de tensão",
+      "dimensions": {
+        "length": 200,
+        "width": 100,
+        "height": 150,
+        "thickness": 10
+      },
+      "geometry": "composite",
+      "defaultMaterial": "aluminum",
+      "thumbnail": "⌐"
+    },
+    {
+      "id": "sphere",
+      "name": "Esfera",
+      "category": "Geral",
+      "description": "Esfera para análise de pressão uniforme",
+      "dimensions": {
+        "radius": 50
+      },
+      "geometry": "sphere",
+      "defaultMaterial": "steel",
+      "thumbnail": "⚪"
+    },
+    {
+      "id": "cone",
+      "name": "Cone",
+      "category": "Geral",
+      "description": "Cone para análise de distribuição de carga",
+      "dimensions": {
+        "radius": 50,
+        "height": 150
+      },
+      "geometry": "cone",
+      "defaultMaterial": "aluminum",
+      "thumbnail": "🔺"
+    }
+  ],
+  "materials": [
+    {
+      "id": "steel",
+      "name": "Aço Carbono",
+      "density": 7850,
+      "youngsModulus": 210000,
+      "poissonRatio": 0.3,
+      "yieldStrength": 250,
+      "tensileStrength": 400,
+      "color": "#888888",
+      "category": "Metais Ferrosos"
+    },
+    {
+      "id": "stainless_steel",
+      "name": "Aço Inoxidável",
+      "density": 8000,
+      "youngsModulus": 193000,
+      "poissonRatio": 0.31,
+      "yieldStrength": 170,
+      "tensileStrength": 485,
+      "color": "#c0c0c0",
+      "category": "Metais Ferrosos"
+    },
+    {
+      "id": "aluminum",
+      "name": "Alumínio 6061",
+      "density": 2700,
+      "youngsModulus": 69000,
+      "poissonRatio": 0.33,
+      "yieldStrength": 275,
+      "tensileStrength": 310,
+      "color": "#e8e8e8",
+      "category": "Metais Não-Ferrosos"
+    },
+    {
+      "id": "copper",
+      "name": "Cobre",
+      "density": 8960,
+      "youngsModulus": 130000,
+      "poissonRatio": 0.34,
+      "yieldStrength": 70,
+      "tensileStrength": 200,
+      "color": "#b87333",
+      "category": "Metais Não-Ferrosos"
+    },
+    {
+      "id": "titanium",
+      "name": "Titânio",
+      "density": 4506,
+      "youngsModulus": 103000,
+      "poissonRatio": 0.34,
+      "yieldStrength": 880,
+      "tensileStrength": 930,
+      "color": "#d4d4d4",
+      "category": "Ligas Especiais"
+    },
+    {
+      "id": "plastic",
+      "name": "Plástico ABS",
+      "density": 1050,
+      "youngsModulus": 2300,
+      "poissonRatio": 0.35,
+      "yieldStrength": 40,
+      "tensileStrength": 50,
+      "color": "#333333",
+      "category": "Polímeros"
+    },
+    {
+      "id": "concrete",
+      "name": "Concreto",
+      "density": 2400,
+      "youngsModulus": 30000,
+      "poissonRatio": 0.2,
+      "yieldStrength": 30,
+      "tensileStrength": 3,
+      "color": "#808080",
+      "category": "Cerâmicos"
+    },
+    {
+      "id": "glass",
+      "name": "Vidro",
+      "density": 2500,
+      "youngsModulus": 70000,
+      "poissonRatio": 0.22,
+      "yieldStrength": 50,
+      "tensileStrength": 90,
+      "color": "#e0f7ff",
+      "category": "Cerâmicos"
+    }
+  ],
+  "loadCases": [
+    {
+      "id": "tension",
+      "name": "Tração",
+      "description": "Força de tração aplicada",
+      "icon": "➡️",
+      "direction": [1, 0, 0]
+    },
+    {
+      "id": "compression",
+      "name": "Compressão",
+      "description": "Força de compressão aplicada",
+      "icon": "⬅️",
+      "direction": [-1, 0, 0]
+    },
+    {
+      "id": "bending",
+      "name": "Flexão",
+      "description": "Momento de flexão aplicado",
+      "icon": "⬇️",
+      "direction": [0, -1, 0]
+    },
+    {
+      "id": "torsion",
+      "name": "Torção",
+      "description": "Momento de torção aplicado",
+      "icon": "🔄",
+      "direction": [0, 0, 1]
+    },
+    {
+      "id": "shear",
+      "name": "Cisalhamento",
+      "description": "Força de cisalhamento",
+      "icon": "↗️",
+      "direction": [1, 1, 0]
+    },
+    {
+      "id": "pressure",
+      "name": "Pressão",
+      "description": "Pressão uniforme aplicada",
+      "icon": "⊙",
+      "direction": [0, 0, 0]
+    }
+  ],
+  "analysisTypes": [
+    {
+      "id": "static",
+      "name": "Análise Estática",
+      "description": "Análise de tensão e deformação sob cargas estáticas",
+      "icon": "📊"
+    },
+    {
+      "id": "modal",
+      "name": "Análise Modal",
+      "description": "Análise de frequências naturais e modos de vibração",
+      "icon": "📈"
+    },
+    {
+      "id": "thermal",
+      "name": "Análise Térmica",
+      "description": "Análise de distribuição de temperatura",
+      "icon": "🔥"
+    },
+    {
+      "id": "fatigue",
+      "name": "Análise de Fadiga",
+      "description": "Análise de vida útil sob carregamento cíclico",
+      "icon": "⚡"
+    }
+  ]
+}
